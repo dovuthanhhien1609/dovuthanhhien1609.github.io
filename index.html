@@ -45,7 +45,7 @@ nav div a:hover{background:var(--line)}
 </style>
 <nav>
   <b>Hien Do</b>
-  <div><a href="#work">Work</a><a href="#skills">Skills</a><a href="#edu">Education</a><a href="#contact">Contact</a></div>
+  <div><a href="#work">Work</a><a href="#side">Side projects</a><a href="#skills">Skills</a><a href="#edu">Education</a><a href="#contact">Contact</a></div>
 </nav>
 
 <header class="band" style="padding-top:0"><div class="wrap hero">
@@ -273,6 +273,29 @@ summary:focus-visible{outline:3px solid var(--c-ink);outline-offset:4px;border-r
 </main>
 
 <style>
+#side h2{font-size:clamp(34px,4.6vw,60px);font-weight:900;letter-spacing:-.03em;margin-bottom:8px}
+#side .lead2{color:var(--mute);margin:0 0 28px;max-width:40em}
+.sp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.sp a{display:flex;flex-direction:column;gap:8px;text-decoration:none;border-radius:24px;padding:24px;background:var(--glass);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid var(--glass-line);transition:transform .15s}
+.sp a:hover{transform:translateY(-3px)}
+.sp a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.sp h3{font-size:24px;font-weight:800;display:flex;justify-content:space-between;gap:10px}
+.sp h3 em{font-style:normal;color:var(--mute);font-weight:500}
+.sp p{margin:0;color:var(--mute);font-size:15.5px}
+.sp .k{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px;padding-top:6px}
+.sp .k span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--glass);border:1px solid var(--glass-line)}
+.sp .k span:first-child{background:var(--c);border-color:transparent;color:#111114}
+</style>
+<section id="side" class="band"><div class="wrap">
+  <h2>Side projects</h2>
+  <p class="lead2">Things I build on my own time to understand how systems work from the inside.</p>
+  <div class="sp">
+    <a href="https://github.com/dovuthanhhien1609/sdlc-agent" style="--c:var(--blue)"><h3>SDLC Agent <em>→</em></h3><p>A VS Code extension that walks a feature from idea to reviewed code in six gated phases: requirements, design, task breakdown, implementation, testing and review. Each phase produces a schema-validated document, invalid LLM output is retried automatically, and every task and test traces back to a requirement.</p><div class="k"><span>TypeScript</span><span>VS Code API</span><span>LLM</span><span>State machine</span></div></a>
+    <a href="https://github.com/dovuthanhhien1609/go-redis" style="--c:var(--coral)"><h3>go-redis <em>→</em></h3><p>A Redis-compatible server written from scratch: RESP v2 parser, strings and hashes, key expiry, Pub/Sub with pattern subscriptions, AOF persistence with three fsync policies, and graceful shutdown. 175 tests pass under the race detector. I then used it as the cache and realtime event bus of a habit-tracking app built with Go, React, WebSockets and PostgreSQL.</p><div class="k"><span>Go</span><span>RESP</span><span>Persistence</span><span>Docker</span></div></a>
+  </div>
+</div></section>
+
+<style>
 #skills h2{font-size:clamp(34px,4.6vw,60px);font-weight:900;letter-spacing:-.03em;margin-bottom:28px}
 .sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
 .sk div{border-radius:24px;padding:24px;background:var(--glass);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid var(--glass-line)}
@@ -285,7 +308,7 @@ summary:focus-visible{outline:3px solid var(--c-ink);outline-offset:4px;border-r
   <h2>What I bring</h2>
   <div class="sk">
     <div><h3><i style="background:var(--blue)"></i>AI agents</h3><ul><li>Rule-based agents</li><li>Approval gates &amp; undo</li><li>LLMs in narrow roles</li><li>RDF · OWL · SHACL</li><li>SPARQL</li><li>Semantic layers</li><li>Working with AI coding agents</li></ul></div>
-    <div><h3><i style="background:var(--coral)"></i>Software</h3><ul><li>TypeScript</li><li>Python</li><li>Next.js</li><li>FastAPI</li><li>PostgreSQL · RLS</li><li>Redis</li><li>AWS SQS · S3</li><li>Snowflake · pandas</li><li>Vitest · Playwright</li></ul></div>
+    <div><h3><i style="background:var(--coral)"></i>Software</h3><ul><li>TypeScript</li><li>Python</li><li>Go</li><li>Next.js</li><li>FastAPI</li><li>PostgreSQL · RLS</li><li>Redis</li><li>AWS SQS · S3</li><li>Snowflake · pandas</li><li>Vitest · Playwright</li></ul></div>
     <div><h3><i style="background:var(--sun)"></i>Domains</h3><ul><li>Paid media &amp; pacing</li><li>Trafficking &amp; UTMs</li><li>Budget reconciliation</li><li>Eclipse Theia</li><li>FPGA &amp; RISC-V</li><li>Bare-metal debug</li><li>Electronics &amp; telecoms</li></ul></div>
   </div>
 </div></section>
