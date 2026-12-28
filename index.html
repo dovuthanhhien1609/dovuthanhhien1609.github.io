@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hien Do portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a software engineer working on AI agents, knowledge graphs, data pipelines and embedded IDE tooling. Frosted glass panels tinted in pastel colours, one per project, with short summaries that expand into full case studies, plus skills, education and contact. Similar to a developer resume site or personal homepage.">
+<meta name="description" content="Portfolio of Hien Do, software engineer in Hanoi building AI agents, knowledge graphs, data pipelines and embedded IDE tooling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111114);--ink:light-dark(#111114,#f3f3f5);--mute:light-dark(#55565e,#a9aab3);--line:light-dark(#e6e6ea,#2a2a31);--blue:#b9a6ff;--coral:#ffb899;--sun:#9fd6ff;--pink:#ffe07a;--dark:#111114;--glass:light-dark(#ffffff80,#1a1a2273);--glass-line:light-dark(#ffffffb3,#ffffff1a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(55vw 55vw at 8% 4%,#b9a6ff66,transparent 62%),radial-gradient(48vw 48vw at 96% 28%,#ffb89966,transparent 62%),radial-gradient(55vw 55vw at 25% 70%,#9fd6ff59,transparent 62%),radial-gradient(45vw 45vw at 85% 95%,#ffe07a55,transparent 62%),var(--bg);background-attachment:fixed;color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Archivo,Inter,sans-serif;margin:0;line-height:1.02}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.glass{background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid var(--glass-line)}
+html{scroll-padding-top:20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--glass);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid var(--glass-line);display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:18px max(5vw,16px)}
+nav b{font:900 22px Archivo,sans-serif;letter-spacing:-.02em}
+nav div{display:flex;gap:6px;flex-wrap:wrap}
+nav div a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:99px}
+nav div a:hover{background:var(--line)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;padding-top:clamp(16px,3vw,40px)}
+.hero h1{font-size:clamp(36px,4.6vw,60px);font-weight:900;letter-spacing:-.03em;line-height:1.05}
+.hero p{font-size:clamp(18px,1.6vw,21px);max-width:30em;margin:22px 0 0}
+.hero .who{color:var(--mute);font-size:17px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding:0;list-style:none}
+.pills li{font-weight:600;font-size:14px;padding:8px 14px;border-radius:99px;color:#111114}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.cta a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;font-weight:700;text-decoration:none}
+.cta .p{background:var(--ink);color:var(--bg)}
+.cta .s{border:2px solid var(--ink)}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<nav>
+  <b>Hien Do</b>
+  <div><a href="#work">Work</a><a href="#skills">Skills</a><a href="#edu">Education</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="band" style="padding-top:0"><div class="wrap hero">
+  <div>
+    <h1>I started with circuits, moved to code, and now build AI agents.</h1>
+    <p>Software engineer from Hanoi, starting a Master of Computer and Information Sciences at Auckland University of Technology (AUT) in 2027. Over the last three years I've built an IDE for embedded and FPGA engineers, a budget-tracking app for a media agency, and an AI agent platform for hotel advertising.</p>
+    <ul class="pills">
+      <li style="background:var(--blue)">AI agents</li>
+      <li style="background:var(--coral)">Knowledge graphs</li>
+      <li style="background:var(--sun)">Data pipelines</li>
+      <li style="background:var(--pink)">Embedded IDEs</li>
+    </ul>
+    <div class="cta"><a class="p" href="#work">See my work</a><a class="s" href="#contact">Get in touch</a></div>
+  </div>
+  <svg viewBox="0 0 520 460" role="img" aria-label="Three objects for three projects: an agent card approving a change, a stack of budget coins with a ledger, and an FPGA chip">
+    <!-- blue panel: agent -->
+    <g transform="rotate(-6 150 150)">
+      <rect x="40" y="40" width="230" height="230" rx="28" fill="var(--blue)"/>
+      <rect x="40" y="200" width="230" height="70" rx="0" fill="#9a83f5"/>
+      <rect x="40" y="240" width="230" height="30" rx="0" fill="#9a83f5"/>
+      <circle cx="155" cy="125" r="52" fill="#fff"/>
+      <rect x="118" y="100" width="74" height="54" rx="16" fill="#111114"/>
+      <circle cx="140" cy="127" r="8" fill="var(--sun)"/><circle cx="170" cy="127" r="8" fill="var(--sun)"/>
+      <rect x="151" y="78" width="8" height="18" rx="4" fill="#111114"/>
+      <rect x="72" y="212" width="166" height="38" rx="19" fill="#fff"/>
+      <circle cx="94" cy="231" r="11" fill="#22c55e"/>
+      <path d="M88 231l4 4 8-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <text x="114" y="237" font-family="Archivo" font-weight="800" font-size="16" fill="#111114">Approved</text>
+    </g>
+    <!-- coral panel: budget -->
+    <g transform="rotate(5 380 200)">
+      <rect x="270" y="90" width="210" height="210" rx="28" fill="var(--coral)"/>
+      <ellipse cx="350" cy="250" rx="46" ry="14" fill="#e8946f"/>
+      <rect x="304" y="196" width="92" height="54" fill="var(--pink)"/>
+      <ellipse cx="350" cy="196" rx="46" ry="14" fill="#fff0b8"/>
+      <rect x="304" y="180" width="92" height="16" fill="var(--pink)"/>
+      <ellipse cx="350" cy="180" rx="46" ry="14" fill="#fff0b8"/>
+      <rect x="404" y="124" width="56" height="140" rx="8" fill="#fff"/>
+      <rect x="414" y="140" width="36" height="6" rx="3" fill="#111114"/>
+      <rect x="414" y="158" width="28" height="6" rx="3" fill="#cfd0d6"/>
+      <rect x="414" y="176" width="32" height="6" rx="3" fill="#cfd0d6"/>
+      <rect x="414" y="194" width="24" height="6" rx="3" fill="#cfd0d6"/>
+      <rect x="414" y="236" width="36" height="14" rx="4" fill="#111114"/>
+      <text x="292" y="130" font-family="Archivo" font-weight="900" font-size="22" fill="#111114">Bank 72%</text>
+    </g>
+    <!-- yellow panel: chip -->
+    <g transform="rotate(-3 220 360)">
+      <rect x="110" y="290" width="230" height="150" rx="28" fill="var(--sun)"/>
+      <g fill="#111114">
+        <rect x="176" y="320" width="98" height="90" rx="10"/>
+        <rect x="160" y="332" width="16" height="6" rx="3"/><rect x="160" y="350" width="16" height="6" rx="3"/><rect x="160" y="368" width="16" height="6" rx="3"/><rect x="160" y="386" width="16" height="6" rx="3"/>
+        <rect x="274" y="332" width="16" height="6" rx="3"/><rect x="274" y="350" width="16" height="6" rx="3"/><rect x="274" y="368" width="16" height="6" rx="3"/><rect x="274" y="386" width="16" height="6" rx="3"/>
+      </g>
+      <text x="225" y="372" text-anchor="middle" font-family="Archivo" font-weight="900" font-size="18" fill="var(--sun)">RISC-V</text>
+      <text x="225" y="394" text-anchor="middle" font-family="Inter" font-weight="600" font-size="11" fill="#ffffffb3">FPGA</text>
+    </g>
+  </svg>
+</div></header>
+
+<style>
+.proj{--c-ink:var(--ink);--c-chip:var(--glass);--c-card:var(--glass);--c-rule:var(--glass-line);color:var(--ink);background:color-mix(in srgb,var(--c) 34%,transparent);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);border:1px solid var(--glass-line);border-radius:32px;margin:0 max(2.5vw,10px) 20px}
+.proj .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.proj .when{font-weight:600;opacity:.8;font-size:15px}
+.proj h2{font-size:clamp(34px,4.6vw,60px);font-weight:900;letter-spacing:-.03em;margin:10px 0 16px}
+.proj .one{font-size:clamp(18px,1.5vw,20px);max-width:34em;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+.tags span{font-size:13px;font-weight:600;padding:5px 11px;border-radius:99px;background:var(--glass);border:1px solid var(--glass-line)}
+.nums{display:grid;gap:12px}
+.num{background:var(--glass);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--glass-line);color:var(--ink);border-radius:20px;padding:18px 20px}
+.num b{display:block;font:900 clamp(30px,3.4vw,44px)/1 Archivo,sans-serif;letter-spacing:-.02em}
+.num span{font-size:14.5px;color:var(--mute)}
+details{grid-column:1/-1;border-top:2px solid var(--c-rule);padding-top:8px}
+summary{cursor:pointer;font:800 18px Archivo,sans-serif;min-height:48px;display:flex;align-items:center;gap:10px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--glass);color:var(--ink);border:1px solid var(--glass-line);font-size:20px}
+details[open] summary::before{content:"−"}
+summary:focus-visible{outline:3px solid var(--c-ink);outline-offset:4px;border-radius:8px}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px 40px;padding:8px 0 4px}
+.more h4{font-size:17px;margin:14px 0 6px}
+.more p,.more li{font-size:15.5px}
+.more p{margin:0 0 8px}
+.more ul{margin:0;padding-left:1.1em}
+.more li{margin-bottom:6px}
+@media(max-width:860px){.proj .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main id="work">
+
+<section class="band proj" style="--c:var(--blue)">
+  <div class="wrap">
+    <div>
+      <div class="when">Jan – Dec 2026 · Soc.one · Design, build lead and client demos</div>
+      <h2>Agentic paid-media platform</h2>
+      <p class="one">A multi-tenant SaaS for agencies that run paid media across many locations, built for hotel franchise brands and piloted with an agency and its Canadian hotel client. It is designed so new brands come in mainly through configuration. It compares each hotel's ad spend with the plan, suggests budget and bid changes, and catches setup mistakes before a campaign goes live. The agency chooses which changes need a manager's sign-off and which can go through on their own.</p>
+      <div class="tags"><span>TypeScript</span><span>Next.js</span><span>Postgres RLS</span><span>Redis</span><span>RDF · OWL · SHACL</span><span>SPARQL</span><span>AI coding agents</span></div>
+    </div>
+    <div class="nums"><div class="num"><b>20 hotels</b><span>Covered by the demo data, each with its own budget, occupancy and targets per channel</span></div><div class="num"><b>6 of 6</b><span>Planted traffic sheet errors caught by the QA rules, with no false alarms</span></div><div class="num"><b>4 roles</b><span>Manager, specialist, agency buyer and franchise owner, with permissions checked on the server</span></div></div>
+    <details>
+      <summary>Full case study</summary>
+      <div class="more">
+        <div>
+          <h4>Three decisions that shape it</h4>
+          <ul>
+            <li><b>Fixed rules for decisions.</b> Budget, bid and QA decisions use fixed, testable rules; the language model only drafts ad copy and summaries, and is off by default.</li>
+            <li><b>One gate for every change,</b> with four modes: by hand, recommend only, with approval, within limits.</li>
+            <li><b>Tenants isolated in the database:</b> Postgres row-level security blocks cross-tenant reads even if code forgets a filter.</li>
+          </ul>
+          <h4>Traffic sheet QA</h4>
+          <p>Getting a campaign live took about two weeks of manual work, with UTMs, placement names and flight dates checked by eye. I automated those checks on uploaded sheets: brand rules as a versioned JSON spec, must-fix issues that block the next stage, one-click suggested fixes, and dismissals that need a reason and carry over to later uploads.</p>
+        </div>
+        <div>
+          <h4>Ontology and semantic layer</h4>
+          <p>Alongside the product, I researched and prototyped an RDF knowledge graph for the campaign data, described below, so metrics such as pace and cost per booking can have one governed definition.</p>
+          <h4>How it was built</h4>
+          <p>I split the work into small steps, wrote the brief for each and had AI coding agents implement them, then reviewed every step from screenshots rather than reports. That caught what automated checks missed: agents running on the real clock instead of the demo date, silently skipped tests, numbers that disagreed between screens, jargon on client screens.</p>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section class="band proj" style="--c:var(--coral)">
+  <div class="wrap">
+    <div>
+      <div class="when">May 2025 – Jan 2026, support since · Soc.one · Software engineer, team of 9</div>
+      <h2>Media deal &amp; budget tracking</h2>
+      <p class="one">An internal app for a media-buying agency that decides, every day, which contract each insertion order belongs to and which budget it draws on. I built the daily run pipeline and the review queues, and moved it off a single Dash app.</p>
+      <div class="tags"><span>Python</span><span>FastAPI</span><span>Dash</span><span>pandas</span><span>PostgreSQL</span><span>Redis</span><span>AWS SQS · S3</span><span>Snowflake</span></div>
+    </div>
+    <div class="nums"><div class="num"><b>10–15 → 5 min</b><span>Budget recompute after the move to web and worker, now running in the background</span></div><div class="num"><b>8 feeds</b><span>Pulled from Snowflake every day and snapshotted to S3 before processing</span></div><div class="num"><b>3 systems</b><span>Orders, invoices and contracts brought into one database</span></div></div>
+    <details>
+      <summary>Full case study</summary>
+      <div class="more">
+        <div>
+          <h4>The problem</h4>
+          <p>The agency buys media at a discount under supplier contracts and resells it. Each contract carries a budget that many orders draw on. The data sat in three systems, rules differed per deal, and early on it was exported to Excel by hand.</p>
+          <h4>My part</h4>
+          <ul>
+            <li><b>Daily run pipeline:</b> scheduled, from a button or the CLI, one run at a time. Preflight, fetch, dated snapshots on S3, load, vendor, client and deal-wording checks, budget assignment, one transactional save. Failures are tagged with their stage.</li>
+            <li><b>Review queues</b> for orders that fail a check, each with its reason. Users fix the source and rerun, or push an order straight to the tracker.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hardest problem: moving off a single Dash app</h4>
+          <p>The app kept its data in Parquet files and did heavy work inside the web process: a recompute took 10 to 15 minutes and blocked the screen. I migrated it to a web container and a worker container, with PostgreSQL as the single source of truth, heavy jobs on the worker through SQS, and Redis for caching and progress messages pushed to the browser. A recompute now takes about 5 minutes in the background.</p>
+          <h4>Built for reliability</h4>
+          <p>Atomic saves keep yesterday's data if a run fails; each message runs at most once; only transient errors retry, the rest go to a dead-letter queue; circuit breakers stop the worker cleanly. Sign-in with Microsoft Entra ID, permissions checked by Casbin down to the column.</p>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section class="band proj" style="--c:var(--pink)">
+  <div class="wrap">
+    <div>
+      <div class="when">2026 · part of an agentic project beside the budget-tracking app, prototyped for the ad platform</div>
+      <h2>Knowledge graph for media money</h2>
+      <p class="one">For an agentic project running alongside the budget-tracking app, I researched and modelled its orders, contracts and budgets as an RDF ontology, then prototyped the same approach for campaigns on the ad platform: one shared meaning of the data, wrong links caught before they become wrong balances, and governed definitions for a future AI assistant to answer from instead of guessing.</p>
+      <div class="tags"><span>RDF · Turtle</span><span>RDFS · OWL</span><span>SHACL</span><span>SPARQL</span><span>Oxigraph</span><span>GraphDB (planned)</span><span>Semantic layer</span></div>
+    </div>
+    <div class="nums">
+      <div class="num"><b>OWL</b><span>Classes, subclasses, inverse and transitive relations for brands, properties, campaigns, orders, contracts and budgets</span></div>
+      <div class="num"><b>SHACL</b><span>Shapes that reject impossible links, such as an order counted against another partner's budget or against two budgets at once</span></div>
+      <div class="num"><b>SPARQL</b><span>Queries over Oxigraph, with GraphDB planned as the store at larger scale</span></div>
+    </div>
+    <details>
+      <summary>Why an ontology</summary>
+      <div class="more">
+        <div>
+          <h4>The problem</h4>
+          <p>Both products reconcile money across systems that name the same things differently: a media-buying system, a CRM holding the contracts, programmatic platforms and ad accounts. A wrong link means spend counted against the wrong budget or contract, and nobody can say why a number is what it is.</p>
+          <h4>What the ontology gives</h4>
+          <ul>
+            <li><b>One meaning:</b> what an order, a contract or a budget is, and how they relate, defined once.</li>
+            <li><b>Rules the business can read:</b> when an order belongs to a deal and which budget it may draw on, written as data rather than buried in code.</li>
+            <li><b>Checks before money moves:</b> SHACL shapes catch impossible links on the way in.</li>
+            <li><b>Traceable figures:</b> every balance goes back to its source facts and the rule applied.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Semantic layer</h4>
+          <p>Next to the graph, a semantic layer I wrote defines each metric once, such as pace, cost per booking and budget utilisation, so screens, reports and a future assistant all compute the same number.</p>
+          <h4>Trade-off</h4>
+          <p>Modelling takes effort up front and the team has to learn RDF. The graph holds meaning and rules; the calculations still run in PostgreSQL. It lives in the agentic project beside the budget-tracking app, not inside the app itself; on the ad platform it is still a prototype.</p>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section class="band proj" style="--c:var(--sun)">
+  <div class="wrap">
+    <div>
+      <div class="when">Aug 2023 – Apr 2025 · Soc.one · Software engineer, team of 5</div>
+      <h2>IDE for embedded &amp; FPGA</h2>
+      <p class="one">A custom IDE on Eclipse Theia, the framework behind TI Code Composer Studio and AMD Vitis. I owned the main embedded features: peripheral views, bare-metal tracing, code coverage and one-click FPGA programming.</p>
+      <div class="tags"><span>TypeScript</span><span>Eclipse Theia</span><span>Quartus</span><span>Vivado</span><span>RISC-V</span><span>CMake</span><span>Yocto</span></div>
+    </div>
+    <div class="nums"><div class="num"><b>2 toolchains</b><span>Intel Quartus and AMD Xilinx Vivado behind one program-device button</span></div><div class="num"><b>3 extensions</b><span>Peripheral views, bare-metal tracing and code coverage, owned end to end</span></div><div class="num"><b>2 RISC-V cores</b><span>VexRiscv and NEORV32 brought up on FPGA boards from the IDE</span></div></div>
+    <details>
+      <summary>Full case study</summary>
+      <div class="more">
+        <div>
+          <h4>Features I owned</h4>
+          <ul>
+            <li><b>Peripheral views:</b> a chip's registers during a debug session, read from the device's register description.</li>
+            <li><b>Bare-metal tracing:</b> execution traces from firmware with no operating system, shown as a timeline.</li>
+            <li><b>Code coverage:</b> data collected from the target after a test run, covered and missed lines marked in the editor.</li>
+            <li><b>FPGA programming:</b> a <code>.sof</code> through Quartus Programmer and USB-Blaster on Terasic boards, or a <code>.bit</code> through Vivado on AMD Xilinx boards, before firmware goes onto the core.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hardest problem: one IDE over many tools and boards</h4>
+          <p>Quartus and Vivado each program a board their own way, and every target hands back trace and coverage data differently. I put a common interface in the IDE backend with one adapter per toolchain, so one button programs the device and results land in the same views whichever board is connected.</p>
+          <h4>Research</h4>
+          <ul>
+            <li><b>CMake with cross-compilation toolchains:</b> taken from study to a shipped feature.</li>
+            <li><b>Yocto builds from the IDE:</b> layers, recipes and BitBake, written up as a report for the team.</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+</main>
+
+<style>
+#skills h2{font-size:clamp(34px,4.6vw,60px);font-weight:900;letter-spacing:-.03em;margin-bottom:28px}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.sk div{border-radius:24px;padding:24px;background:var(--glass);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid var(--glass-line)}
+.sk h3{font-size:24px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.sk h3 i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.sk ul{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.sk li{background:var(--glass);border:1px solid var(--glass-line);border-radius:99px;padding:6px 12px;font-size:14px;font-weight:500}
+</style>
+<section id="skills" class="band"><div class="wrap">
+  <h2>What I bring</h2>
+  <div class="sk">
+    <div><h3><i style="background:var(--blue)"></i>AI agents</h3><ul><li>Rule-based agents</li><li>Approval gates &amp; undo</li><li>LLMs in narrow roles</li><li>RDF · OWL · SHACL</li><li>SPARQL</li><li>Semantic layers</li><li>Working with AI coding agents</li></ul></div>
+    <div><h3><i style="background:var(--coral)"></i>Software</h3><ul><li>TypeScript</li><li>Python</li><li>Next.js</li><li>FastAPI</li><li>PostgreSQL · RLS</li><li>Redis</li><li>AWS SQS · S3</li><li>Snowflake · pandas</li><li>Vitest · Playwright</li></ul></div>
+    <div><h3><i style="background:var(--sun)"></i>Domains</h3><ul><li>Paid media &amp; pacing</li><li>Trafficking &amp; UTMs</li><li>Budget reconciliation</li><li>Eclipse Theia</li><li>FPGA &amp; RISC-V</li><li>Bare-metal debug</li><li>Electronics &amp; telecoms</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+#edu h2{font-size:clamp(34px,4.6vw,60px);font-weight:900;letter-spacing:-.03em;margin-bottom:28px}
+.ed{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.ed div{border-radius:24px;padding:24px;background:var(--glass);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid var(--glass-line)}
+.ed span{font-size:14px;font-weight:600;color:var(--mute)}
+.ed h3{font-size:24px;font-weight:800;margin:6px 0 4px}
+.ed p{margin:0;color:var(--mute)}
+.ed b{color:var(--ink)}
+</style>
+<section id="edu" class="band"><div class="wrap">
+  <h2>Education</h2>
+  <div class="ed">
+    <div><span>From 2027</span><h3>Master of Computer and Information Sciences</h3><p>Auckland University of Technology (AUT), New Zealand</p></div>
+    <div><span>2018 – 2023</span><h3>Engineer's degree in Electronics and Telecommunications</h3><p>Hanoi University of Science and Technology (HUST), Vietnam · GPA 3.63 / 4.0</p></div>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--glass);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);border:1px solid var(--glass-line);border-radius:32px;margin:0 max(2.5vw,10px) 20px}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.me{display:flex;gap:18px;align-items:center;margin-bottom:22px}
+.av{flex:none;width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font:900 26px Archivo,sans-serif;color:#111114;background:conic-gradient(from 200deg,var(--blue),var(--coral),var(--pink),var(--sun),var(--blue))}
+.me b{display:block;font:800 22px Archivo,sans-serif}
+.me span{color:var(--mute);font-size:15px}
+footer h2{font-size:clamp(36px,4.6vw,60px);font-weight:900;letter-spacing:-.03em}
+footer p{color:var(--mute);font-size:17px;max-width:30em;margin:14px 0 0}
+.facts2{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.facts2 span{font-size:14px;font-weight:600;padding:6px 12px;border-radius:99px;background:var(--glass);border:1px solid var(--glass-line)}
+.links{display:grid;gap:10px}
+.links a{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:center;text-decoration:none;padding:14px 16px;border-radius:18px;background:var(--glass);border:1px solid var(--glass-line);transition:transform .15s}
+.links a:hover{transform:translateY(-2px)}
+.links a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.links i{width:44px;height:44px;border-radius:12px;display:grid;place-items:center}
+.links svg{width:22px;height:22px}
+.links b{display:block;font-size:16px}
+.links small{display:block;color:var(--mute);font-size:14px;overflow-wrap:anywhere}
+.links em{font-style:normal;font-size:20px;color:var(--mute)}
+.copy{margin-top:36px;padding-top:18px;border-top:1px solid var(--glass-line);color:var(--mute);font-size:14px}
+@media(max-width:820px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer id="contact" class="band"><div class="wrap">
+  <div class="ct">
+    <div>
+      <div class="me"><div class="av" aria-hidden="true">HD</div><div><b>Hien Do</b><span>Software engineer · Master of Computer and Information Sciences student, AUT (2027)</span></div></div>
+      <h2>Let's talk.</h2>
+      <p>Open to part-time roles, internships and research collaborations in software and AI agent engineering, in Auckland or remote.</p>
+    </div>
+    <div class="links">
+      <a href="mailto:hiendvt09@gmail.com"><i style="background:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="#111114" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></i><span><b>Email</b><small>hiendvt09@gmail.com</small></span><em>→</em></a>
+      <a href="https://www.linkedin.com/in/do-vu-thanh-hien-b750b3244/"><i style="background:var(--coral)"><svg viewBox="0 0 24 24" fill="#111114"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V21h-4z"/></svg></i><span><b>LinkedIn</b><small>in/do-vu-thanh-hien</small></span><em>→</em></a>
+      <a href="https://github.com/dovuthanhhien1609"><i style="background:var(--sun)"><svg viewBox="0 0 24 24" fill="#111114"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></i><span><b>GitHub</b><small>dovuthanhhien1609</small></span><em>→</em></a>
+    </div>
+  </div>
+  <div class="copy">© 2026 Hien Do</div>
+</div></footer>
+
+</body>
+</html>
